@@ -1,0 +1,1 @@
+kops blog : https://mustafa-k8s.hashnode.dev/kops-kubernetes-operations-the-ultimate-guide-for-devops-engineers

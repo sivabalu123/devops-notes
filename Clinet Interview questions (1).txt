@@ -1,0 +1,19 @@
+Client Interview
+
+1)Introduction of your project
+2)when containers are running in prod server we need to update the pods we don't need to stop application we need to update the pod in prod server what should we do.
+3)we see pods are running what if pod get error we can see any visualize Kubernetes dashboard like we can see in server
+4)write terraform autoscaling by using YML file and delete the autoscaling group by terraform code itself
+5)what if pod is not running then we can get the pods by (kubectl get pods) in our terminal we didn't get any pods what should we do. 
+6)we are getting logs from users from that logs what u have identified
+7)what if server or pods deleted the deletion these things will get issues how to overcome these
+8)We have different environments dev test prod we write all terraform file in one server or u can use different terraform files for different server(Workspace in Terrafrom)
+9)how can we see the pod health in dashboard not in server
+10)how can we write yaml file in terraform for a pod or server to be healthy
+11)In your resume your saying that you are devops engineer but u doing only automation work like seeing Jenkins pipeline and monitoring and operation only where is development
+12)You didn't have an access to see pods what should you do
+13)By terraform we can create only ec2 or any other things
+14)if you update the data in container that will reflect to all containers or not(volumes concept)
+15)How would you deploy an image in Kubernetes cluster
+16)Grace period for node and pod
+17)Day to day activities in your project

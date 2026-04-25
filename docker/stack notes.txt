@@ -1,0 +1,1 @@
+stack blog : https://docker77.hashnode.dev/docker-stack-simplifying-multi-container-applications-on-cluster

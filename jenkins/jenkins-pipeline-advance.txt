@@ -1,0 +1,6 @@
+Hey! here is the blog for advance pipelines. 
+Nekosame boss! 
+have a look for 10 mins. Its completely worthy with multiple examples 
+
+
+link: https://devops-cicd.hashnode.dev/advanced-jenkins-pipelines

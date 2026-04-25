@@ -1,0 +1,95 @@
+Jenkins:
+1.Master and slave concepts
+2.Jenkins full project explanation
+3.write a jenkins pipeline for below requirement.
+    1. pull source code from github or any VCS
+    2. Read version from version file that resides in source code
+    3. do a docker build and push docker image to artifactory (note the dockerfile name is DevBuild)
+    4. deployment to kubernetes namespace using below details
+ 
+               namespace - devenv
+               cluster - abc
+               image version that came from sptep#3
+               use helm chart or kubernetes yml files for the deployment
+    5. send build notification
+4.Give any example pipeline of declarative syntax?
+5.Challenges in cicd pipeline 
+6.Describe your experience with continuous integration and continuous deployment (CI/CD) pipelines.
+7.types of pipelines
+8.plugins you used in Jenkins
+9.how can you manage secrets in Jenkins pipeline
+10.if you have multiple jobs the job should run after the previous job execution?
+11.Shared libraries
+12.If pipeline fails at a certain stage then it should be fixed and start from the failed stage but not from beginning how will you achieve this?
+13.how can you schedule jobs automatically in Jenkins?
+-----------------------------
+Docker:
+1.Docker Swarm concept.
+2.Docker file components
+3.Write a docker file for python application
+4.Multistage docker file
+5.Docker networks and volumes
+6.Most of docker commands they asked.
+7.how can you optimize the docker image
+8.how can pass variables inside the containers without going into containers?
+---------------------------------
+Kubernetes:
+1.Kuberenetes trouble shooting techniques(ImagePullBackOff,CrashLoopBackOff,OOM Killed).
+2.Diff b/w PV and PVC?
+3.K8s running a web application two pods are failing how will you troubleshoot this
+4.How do you manage sensitive data in k8s
+5.K8's architecture explanation?
+6.How will you a trouble shoot networking connectivity in k8s
+7.k8s deployment strategies?
+8.how can ensure that application has zero downtime?
+9.RBAC
+10.Diff b/w user account and service account?
+11.What is the container?
+12.Configmaps and secrets?
+13.write a manifest file for pod and deployment?
+-----------------------------------
+Terraform:
+1.Terraform using creation of AWS resources.
+2.How to integrate terraform with AWS.
+3.Using terraform I want to replicate the data in 100 different AWS accounts.
+3.If I want to a change a configuration like t2.large to t2.medium using terraform script in 100 different aws account at a time.how will you do that?
+4.Terraform modules
+5.Terraform with cicd pipeline 
+6.Terraform workspace concept
+7.What is terraform state file
+8.Example me about statefile locking
+9.Terraform import in local 
+-----------------------------------------
+AWS:
+1.kind of applications deployed in cloud.
+2.How one microservice is communicated with another in EKS?
+3.P90,P95,P99 what is it metrics?
+4.NAT vs IGW?
+5.How to set up CDN?
+6.AWS Service related to firewall(WAF).
+7.Authentication vs Authorization
+8.RDS Database service?
+9.Troubleshooting related to database star method?
+10.RCA documentation?
+11.Difference between AWS backup and S3?
+12.VPC related questions like subnets,NAT,IGW,Public and private subnets?
+13.How to create an alarm in AWS CloudWatch
+14.Explain about AWS Lambda?
+15.Difference between ECS and EKS?
+16.Give me examples for AWS cost optimization techniques?
+17.Spot instances and reserved instances in AWS?
+18.auto scaling configuration in EC2
+19.steps to map ASG to load balancer mapping 
+------------------------------------------
+Ansible:
+1.Ansible playbooks failing due to permission error how will you troubleshoot this
+2.Idempodent in ansible 
+3.How do you trouble shoot the ansible playbook
+4.Ansible vault
+5.You need to connect to 10 Linux machines from ansible host for patching
+6.can you name some tasks you have done in your organization using ansible?
+7.Ansible modules
+8.what is inventory file
+9.where do you store worker node ip addresses
+
+
